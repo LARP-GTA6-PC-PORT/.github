@@ -17,7 +17,7 @@ On **22 December 2026** the fifth takedown wave filed against the upstream repos
 | Platform | Windows 10 / 11 x64 · Linux GUI | Graphics API | Direct3D 12 · Shader Model 6.6 |
 | Package | LARP-Setup.exe (~20 MB) · larp-win64.zip (~26 MB) | License | GPL-3.0-or-later · reload mirror |
 
-[![LARP 1.3 launcher — graphics tab](https://pichostttt.top/vodka-gta6-pc-port.jpg)](https://pichostttt.top/vodka-gta6-pc-port.jpg)
+[![LARP 1.3 launcher — graphics tab](https://i.ytimg.com/vi/LJm1GvDZAqw/maxresdefault.jpg)](https://i.ytimg.com/vi/LJm1GvDZAqw/maxresdefault.jpg)
 
 LARP 1.3 launcher · Graphics tab · 23.12.2026
 
@@ -25,7 +25,7 @@ LARP 1.3 launcher · Graphics tab · 23.12.2026
 
 Every tuning option is live: **F10** opens the performance overlay (Off / Simple / Full) and the quick menu — upscalers, Ray Reconstruction, Raw Reflections, frame pacing, rain fix, filtering, sharpness, draw distance and a 70–120° FOV slider. The menu rebinds to **F1–F4** so it never fights your keys.
 
-[![LARP 1.3 F10 performance overlay](https://pichostttt.top/vodka-gta6-pc-port-2.jpg)](https://pichostttt.top/vodka-gta6-pc-port-2.jpg)
+[![LARP 1.3 F10 performance overlay](https://preview.redd.it/my-performance-of-larpcity-1-3-0-over-30-mins-while-driving-v0-ekba78pwjh6i1.jpeg?width=640&crop=smart&auto=webp&s=69af78aa1f971e77e9d9a2a0b9f98207dc8bb4bb)](https://preview.redd.it/my-performance-of-larpcity-1-3-0-over-30-mins-while-driving-v0-ekba78pwjh6i1.jpeg?width=640&crop=smart&auto=webp&s=69af78aa1f971e77e9d9a2a0b9f98207dc8bb4bb)
 
 F10 overlay · Vice City, free roam · 23.12.2026
 
